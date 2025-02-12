@@ -9,3 +9,7 @@ Yo!
 
 [![Deploy to Cyclic](https://deploy.cyclic.app/button.svg)](https://deploy.cyclic.app/)
 
+
+## Run
+npm install
+node index.js
